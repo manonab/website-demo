@@ -67,7 +67,7 @@ export default function ParallaxHero({
         />
       </div>
 
-      <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/40 to-background" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-background/30 to-background" />
 
       <div className="relative h-full container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-20">
         <BackLink className="w-fit mb-8" />

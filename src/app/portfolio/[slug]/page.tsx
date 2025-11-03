@@ -1,4 +1,3 @@
-// src/app/portfolio/[slug]/page.tsx
 import { projectsData } from "@/lib/projectData";
 import ProjectDetail from "@/components/ProjectDetail";
 import type { Metadata } from "next";
